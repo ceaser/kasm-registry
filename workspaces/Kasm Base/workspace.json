@@ -1,0 +1,26 @@
+{
+  "description": "Personalized Ubuntu Noble desktop for development: Claude Code, Codex, opencode, Node.js, Neovim, tmux, GitHub CLI, Alacritty, Firefox and 1Password. Other images build on it. The image is private: set GHCR credentials on the workspace.",
+  "docker_registry": "https://ghcr.io/",
+  "image_src": "kasm-base.png",
+  "run_config": {
+    "hostname": "kasm"
+  },
+  "categories": [
+    "Development",
+    "Desktop"
+  ],
+  "friendly_name": "Kasm Base",
+  "architecture": [
+    "amd64"
+  ],
+  "compatibility": [
+    {
+      "version": "1.19.x",
+      "image": "ghcr.io/ceaser/kasm-base:latest",
+      "uncompressed_size_mb": 7126,
+      "available_tags": [
+        "latest"
+      ]
+    }
+  ]
+}
